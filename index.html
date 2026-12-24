@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rashid Lumunye — Ugandan Filmmaker in Dubai</title>
+<meta name="description" content="Rashid Lumunye is a Ugandan travel filmmaker and storyteller based in Dubai. From a shared bunk bed to a 10-year Golden Visa — behind every video, there is a story.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,600&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0908;--panel:#141110;--gold:#e8b44a;--gold2:#f5d78a;--cream:#f6efe3;--muted:#b8ab96;--line:rgba(232,180,74,.22)}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--cream);font-family:'Space Grotesk',sans-serif;overflow-x:hidden}
+::selection{background:var(--gold);color:#000}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.serif{font-family:'Fraunces',serif}
+.wrap{width:min(1200px,92%);margin:auto}
+nav{position:fixed;inset:0 0 auto;z-index:50;padding:18px 0;background:linear-gradient(rgba(10,9,8,.92),rgba(10,9,8,0));backdrop-filter:blur(6px)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.logo{font-weight:700;letter-spacing:.18em;font-size:.85rem}.logo span{color:var(--gold)}
+.links{display:flex;gap:26px;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase}
+.links a{opacity:.85}.links a:hover{color:var(--gold);opacity:1}
+.btn{display:inline-block;padding:14px 28px;border-radius:999px;background:var(--gold);color:#171106;font-weight:700;letter-spacing:.04em;transition:.3s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(232,180,74,.35)}
+.btn.ghost{background:transparent;color:var(--cream);border:1px solid var(--line)}
+/* HERO */
+.hero{min-height:100svh;position:relative;display:flex;align-items:flex-end;padding:130px 0 70px}
+.hero-bg{position:absolute;inset:0;background:url('images/dubai-night-opt.jpg') center/cover;filter:brightness(.55)}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,9,8,.94) 8%,rgba(10,9,8,.45) 55%,rgba(10,9,8,.15)),linear-gradient(0deg,var(--bg),transparent 45%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:end}
+.eyebrow{color:var(--gold);letter-spacing:.32em;text-transform:uppercase;font-size:.78rem;font-weight:700;margin-bottom:18px}
+.hero h1{font-size:clamp(3.2rem,9vw,7.2rem);line-height:.92;font-weight:900}
+.hero h1 em{color:var(--gold);font-style:italic}
+.hero p.lead{font-size:clamp(1.05rem,2vw,1.3rem);color:#e9dfca;max-width:560px;margin:24px 0 32px;line-height:1.65}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-photo{border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 80px rgba(0,0,0,.6);transform:rotate(2deg)}
+.hero-photo img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.badge{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.82rem;margin-bottom:20px;background:rgba(0,0,0,.35)}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--gold);animation:pulse 1.8s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.stats{border-block:1px solid var(--line);background:var(--panel)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:34px 18px;text-align:center;border-left:1px solid var(--line)}
+.stat:first-child{border-left:0}
+.stat b{font-family:'Fraunces',serif;font-size:clamp(1.7rem,4vw,2.6rem);color:var(--gold);display:block}
+.stat span{color:var(--muted);font-size:.82rem;letter-spacing:.12em;text-transform:uppercase}
+section{padding:110px 0}
+.sec-head{max-width:720px;margin-bottom:56px}
+.sec-head h2{font-size:clamp(2.2rem,5.5vw,3.8rem);line-height:1.05;font-weight:900}
+.sec-head h2 em{color:var(--gold)}
+.sec-head p{color:var(--muted);margin-top:16px;line-height:1.7;font-size:1.05rem}
+.story{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px;align-items:center}
+.story-img{position:relative}
+.story-img img.main{border-radius:22px;aspect-ratio:3/4;object-fit:cover;width:100%}
+.story-img img.small{position:absolute;width:52%;right:-14px;bottom:-34px;border-radius:16px;border:6px solid var(--bg);aspect-ratio:4/3;object-fit:cover}
+.timeline{margin-top:34px;border-left:1px solid var(--line);padding-left:26px;display:grid;gap:24px}
+.timeline div{position:relative}
+.timeline div::before{content:'';position:absolute;left:-32px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--gold)}
+.timeline b{color:var(--gold);letter-spacing:.1em}
+.timeline p{color:var(--muted);line-height:1.65;margin-top:4px}
+.quote{font-family:'Fraunces',serif;font-style:italic;font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.35;text-align:center;max-width:880px;margin:auto}
+.quote span{color:var(--gold)}
+.videos{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;overflow:hidden;transition:.35s}
+.card:hover{transform:translateY(-8px);border-color:var(--gold)}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.card:hover .thumb img{transform:scale(1.07)}
+.play{position:absolute;inset:0;display:grid;place-items:center}
+.play i{width:62px;height:62px;border-radius:50%;background:rgba(232,180,74,.94);display:grid;place-items:center;font-style:normal;color:#171106;font-size:1.2rem;padding-left:4px}
+.card .body{padding:22px}
+.card h3{font-size:1.25rem;line-height:1.3;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.92rem;line-height:1.6}
+.tag{color:var(--gold);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+.work{background:linear-gradient(rgba(10,9,8,.88),rgba(10,9,8,.94)),url('images/kampala-opt.jpg') center/cover}
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.svc{background:rgba(20,17,16,.85);border:1px solid var(--line);border-radius:20px;padding:34px 28px;backdrop-filter:blur(8px);transition:.35s}
+.svc:hover{transform:translateY(-6px);border-color:var(--gold)}
+.svc .num{font-family:'Fraunces',serif;font-size:2.4rem;color:var(--gold)}
+.svc h3{font-size:1.4rem;margin:14px 0 10px}
+.svc p{color:var(--muted);line-height:1.7}
+.course{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.course img{border-radius:22px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.course ul{list-style:none;margin:26px 0 34px;display:grid;gap:14px}
+.course li{padding-left:30px;position:relative;color:#e9dfca}
+.course li::before{content:'✦';position:absolute;left:0;color:var(--gold)}
+.cta{text-align:center;background:radial-gradient(700px 380px at 50% 0%,rgba(232,180,74,.18),transparent),var(--panel);border-block:1px solid var(--line)}
+.cta h2{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:900;line-height:1.05}
+.cta h2 em{color:var(--gold)}
+.cta p{color:var(--muted);margin:20px auto 34px;max-width:560px;line-height:1.7}
+footer{padding:44px 0;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap}
+footer a:hover{color:var(--gold)}
+.reveal{opacity:0;transform:translateY(34px);transition:.9s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:860px){
+.links{display:none}
+.hero .wrap,.story,.course{grid-template-columns:1fr}
+.hero-photo{max-width:420px}
+.stats .wrap{grid-template-columns:1fr 1fr}
+.stat{border-top:1px solid var(--line)}
+.videos,.services{grid-template-columns:1fr}
+section{padding:76px 0}
+.story-img{margin-bottom:40px}
+}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+<a class="logo" href="#">RASHID <span>LUMUNYE</span></a>
+<div class="links"><a href="#story">Story</a><a href="#videos">Videos</a><a href="#work">Work With Me</a><a href="#course">Course</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<header class="hero">
+<div class="hero-bg"></div>
+<div class="wrap">
+<div>
+<div class="badge"><i></i> Uganda → Dubai · UAE Golden Visa</div>
+<p class="eyebrow">Travel Filmmaker · Storyteller · YouTuber</p>
+<h1>Behind every video, there is a <em>story.</em></h1>
+<p class="lead">I'm Rashid Lumunye — a Ugandan filmmaker living in Dubai. I arrived with a suitcase and a tourist visa. Seven years later, I tell the stories of this city and the people chasing their dreams in it.</p>
+<div class="hero-cta">
+<a class="btn" href="https://www.youtube.com/@RashidLumunye" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+<a class="btn ghost" href="#work">Work With Me</a>
+</div>
+</div>
+<div class="hero-photo"><img src="images/rashid-dubai.jpg" alt="Rashid Lumunye overlooking Dubai and the Burj Khalifa"></div>
+</div>
+</header>
+
+<div class="stats"><div class="wrap">
+<div class="stat"><b data-count="34.5" data-suffix="K">0</b><span>YouTube Subscribers</span></div>
+<div class="stat"><b data-count="222">0</b><span>Videos Published</span></div>
+<div class="stat"><b data-count="7.6" data-suffix="M+">0</b><span>YouTube Views</span></div>
+<div class="stat"><b>10-YR</b><span>UAE Golden Visa</span></div>
+</div></div>
+
+<section id="story"><div class="wrap">
+<div class="story">
+<div class="story-img reveal">
+<img class="main" src="images/rashid-portrait.jpg" alt="Rashid Lumunye portrait">
+<img class="small" src="images/kampala-opt.jpg" alt="Kampala, Uganda">
+</div>
+<div class="reveal">
+<p class="eyebrow">My Story</p>
+<div class="sec-head" style="margin-bottom:0"><h2>From a shared bunk bed to the <em>Dubai skyline.</em></h2>
+<p>In 2018 I landed in Dubai at 20 — no degree, no job, almost no money. I slept in shared rooms, worked as an office boy for AED 1,500 a month, and taught myself filmmaking at night on a second-hand phone and laptop.</p></div>
+<div class="timeline">
+<div><b>2018</b><p>Arrived in Dubai from Uganda on a tourist visa. Survival jobs, visa runs, and a camera dream that would not die.</p></div>
+<div><b>2021</b><p>Won a place on the Nas Daily team in Dubai after a hackathon against thousands of applicants. Storytelling became my craft.</p></div>
+<div><b>TODAY</b><p>Full-time creator, 10-year UAE Golden Visa holder, filming across 16+ countries — and teaching the next generation of creators.</p></div>
+</div>
+</div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap reveal">
+<p class="quote">"I'm just a boy from Uganda. Nothing special, no lucky break — <span>just consistency and faith in the craft.</span>"</p>
+</div></section>
+
+<section id="videos" style="background:var(--panel);border-block:1px solid var(--line)"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">Watch</p><h2>Stories people <em>can't stop watching</em></h2>
+<p>Travel, culture and real human journeys — from Dubai to Uganda, New York to Boston.</p></div>
+<div class="videos">
+<a class="card reveal" href="https://www.youtube.com/@RashidLumunye/videos" target="_blank" rel="noopener">
+<div class="thumb"><img src="images/dubai-night-opt.jpg" alt="Dubai at night"><div class="play"><i>▶</i></div></div>
+<div class="body"><span class="tag">Dubai · My Journey</span><h3>How I Went From Zero to Dubai Golden Residency</h3><p>The full story — bunk beds, AED 1,500 salary, and the visa that changed everything.</p></div></a>
+<a class="card reveal" href="https://www.youtube.com/@RashidLumunye/videos" target="_blank" rel="noopener">
+<div class="thumb"><img src="images/rashid-summit.jpg" alt="Rashid Lumunye speaking on stage"><div class="play"><i>▶</i></div></div>
+<div class="body"><span class="tag">Documentary · Response</span><h3>My Response to BBC After the Death in Dubai Documentary</h3><p>When my footage appeared in a BBC documentary, I told my side of the story.</p></div></a>
+<a class="card reveal" href="https://www.youtube.com/@RashidLumunye/videos" target="_blank" rel="noopener">
+<div class="thumb"><img src="images/kampala-opt.jpg" alt="Kampala Uganda"><div class="play"><i>▶</i></div></div>
+<div class="body"><span class="tag">Travel · Culture</span><h3>24 Hours in New York &amp; Boston</h3><p>An African storyteller takes on America — one city, one day, one camera.</p></div></a>
+</div>
+<div style="text-align:center;margin-top:44px"><a class="btn ghost" href="https://www.youtube.com/@RashidLumunye" target="_blank" rel="noopener">All 222 Videos on YouTube →</a></div>
+</div></section>
+
+<section id="work" class="work"><div class="wrap">
+<div class="sec-head reveal"><p class="eyebrow">For Brands &amp; Governments</p><h2>Work <em>with me</em></h2>
+<p>I help brands, destinations and governments tell stories people actually feel — not ads people skip.</p></div>
+<div class="services">
+<div class="svc reveal"><div class="num">01</div><h3>Brand Story Films</h3><p>Cinematic short films that put your brand inside a real human story, made for YouTube, Instagram and TikTok.</p></div>
+<div class="svc reveal"><div class="num">02</div><h3>Destination Content</h3><p>Travel and culture storytelling that shows a city through the eyes of someone who lived its struggle and its dream.</p></div>
+<div class="svc reveal"><div class="num">03</div><h3>Speaking &amp; Panels</h3><p>Creator-economy talks and panels — from government summits to creator events across the UAE and beyond.</p></div>
+</div>
+</div></section>
+
+<section id="course"><div class="wrap">
+<div class="course">
+<div class="reveal">
+<p class="eyebrow">Video Creator Pro</p>
+<div class="sec-head" style="margin-bottom:0"><h2>Learn to tell stories that <em>travel the world</em></h2>
+<p>I started with a second-hand phone. In Video Creator Pro, I teach you exactly how I did it — step by step, live with me.</p></div>
+<ul>
+<li>Storytelling that hooks viewers in the first 3 seconds</li>
+<li>Shooting professional video on a phone or camera</li>
+<li>Editing, pacing and sound that keeps people watching</li>
+<li>Growing on YouTube, Instagram and TikTok</li>
+</ul>
+<a class="btn" href="https://nas.io/videocreatorpro" target="_blank" rel="noopener">Join Video Creator Pro</a>
+</div>
+<img class="reveal" src="images/rashid-summit.jpg" alt="Rashid Lumunye teaching and speaking">
+</div>
+</div></section>
+
+<section id="contact" class="cta"><div class="wrap reveal">
+<p class="eyebrow">Let's Create</p>
+<h2>Have a story<br>worth <em>telling?</em></h2>
+<p>For brand collaborations, speaking and media — write to me. I read every serious message myself.</p>
+<a class="btn" href="mailto:hello@rashidlumunye.com">hello@rashidlumunye.com</a>
+<div style="margin-top:26px;display:flex;gap:22px;justify-content:center;flex-wrap:wrap">
+<a href="https://www.youtube.com/@RashidLumunye" target="_blank" rel="noopener">YouTube ↗</a>
+<a href="https://www.instagram.com/rashidfreestyler" target="_blank" rel="noopener">Instagram ↗</a>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<span>© <span id="yr"></span> Rashid Lumunye · Dubai, UAE</span>
+<span>Uganda 🇺🇬 → Dubai 🇦🇪 · Behind every video, there is a story.</span>
+</div></footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+const cio=new IntersectionObserver(es=>es.forEach(e=>{
+ if(!e.isIntersecting)return;cio.unobserve(e.target);
+ const end=parseFloat(e.target.dataset.count),suf=e.target.dataset.suffix||'',dec=String(end).includes('.')?1:0;let t0;
+ const step=t=>{if(!t0)t0=t;const p=Math.min((t-t0)/1400,1);e.target.textContent=(end*p).toFixed(dec)+suf;if(p<1)requestAnimationFrame(step)};
+ requestAnimationFrame(step);
+}),{threshold:.5});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+</script>
+</body>
+</html>
