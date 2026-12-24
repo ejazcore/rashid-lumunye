@@ -69,7 +69,7 @@ section{padding:110px 0}
 .card .thumb img{width:100%;height:100%;object-fit:cover;transition:.5s}
 .card:hover .thumb img{transform:scale(1.07)}
 .play{position:absolute;inset:0;display:grid;place-items:center}
-.play i{width:62px;height:62px;border-radius:50%;background:rgba(232,180,74,.94);display:grid;place-items:center;font-style:normal;color:#171106;font-size:1.2rem;padding-left:4px}
+.play i{width:62px;height:62px;border-radius:50%;background:rgba(232,180,74,.94);display:grid;place-items:center;font-style:normal;color:#171106;padding-left:4px}
 .card .body{padding:22px}
 .card h3{font-size:1.25rem;line-height:1.3;margin-bottom:8px}
 .card p{color:var(--muted);font-size:.92rem;line-height:1.6}
@@ -85,7 +85,7 @@ section{padding:110px 0}
 .course img{border-radius:22px;aspect-ratio:4/5;object-fit:cover;width:100%}
 .course ul{list-style:none;margin:26px 0 34px;display:grid;gap:14px}
 .course li{padding-left:30px;position:relative;color:#e9dfca}
-.course li::before{content:'✦';position:absolute;left:0;color:var(--gold)}
+.course li::before{content:'';position:absolute;left:0;top:.62em;width:16px;height:2px;background:var(--gold);border-radius:2px}
 .cta{text-align:center;background:radial-gradient(700px 380px at 50% 0%,rgba(232,180,74,.18),transparent),var(--panel);border-block:1px solid var(--line)}
 .cta h2{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:900;line-height:1.05}
 .cta h2 em{color:var(--gold)}
@@ -105,11 +105,56 @@ footer a:hover{color:var(--gold)}
 section{padding:76px 0}
 .story-img{margin-bottom:40px}
 }
+
+/* Mobile polish */
+.nav-cta{display:none}
+html,body{overflow-x:clip;max-width:100%}
+img{height:auto}
+.btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+@media(max-width:860px){
+  .nav-cta{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border:1px solid var(--line);border-radius:999px;font-size:.82rem;letter-spacing:.08em;text-transform:uppercase}
+  .hero{padding:118px 0 54px;min-height:auto}
+  .hero-photo{transform:none;width:100%}
+  .story-img img.small{right:0}
+}
+@media(max-width:560px){
+  .wrap{width:calc(100% - 32px)}
+  nav{padding:12px 0}
+  .logo{font-size:.78rem;letter-spacing:.14em}
+  .hero{padding:104px 0 44px}
+  .badge{font-size:.76rem;padding:7px 12px;max-width:100%}
+  .eyebrow{letter-spacing:.2em;font-size:.7rem;line-height:1.7}
+  .hero h1{font-size:clamp(2.55rem,13vw,3.4rem);line-height:1}
+  .hero p.lead{font-size:1rem;line-height:1.6;margin:18px 0 24px}
+  .hero-cta{gap:10px}
+  .hero-cta .btn{flex:1 1 100%;padding:14px 18px}
+  .hero-photo img{aspect-ratio:4/5}
+  .stat{padding:22px 8px}
+  .stat b{font-size:1.55rem}
+  .stat span{font-size:.68rem;letter-spacing:.08em}
+  section{padding:58px 0}
+  .sec-head{margin-bottom:34px}
+  .sec-head h2{font-size:2rem}
+  .sec-head p{font-size:.98rem}
+  .story,.course{gap:36px}
+  .timeline{padding-left:22px}
+  .timeline div::before{left:-28px}
+  .quote{font-size:1.45rem;text-align:left}
+  .card .body{padding:18px}
+  .svc{padding:26px 20px}
+  .course img{aspect-ratio:4/3}
+  .course ul{gap:12px}
+  .cta h2{font-size:2.3rem}
+  .cta .btn{max-width:100%;word-break:break-all;padding:14px 16px}
+  footer{padding:34px 0 40px}
+  footer .wrap{flex-direction:column;gap:8px}
+}
 </style>
 </head>
 <body>
 <nav><div class="wrap">
 <a class="logo" href="#">RASHID <span>LUMUNYE</span></a>
+<a class="nav-cta" href="#contact">Contact</a>
 <div class="links"><a href="#story">Story</a><a href="#videos">Videos</a><a href="#work">Work With Me</a><a href="#course">Course</a><a href="#contact">Contact</a></div>
 </div></nav>
 
@@ -117,12 +162,12 @@ section{padding:76px 0}
 <div class="hero-bg"></div>
 <div class="wrap">
 <div>
-<div class="badge"><i></i> Uganda → Dubai · UAE Golden Visa</div>
+<div class="badge"><i></i> Uganda to Dubai · UAE Golden Visa</div>
 <p class="eyebrow">Travel Filmmaker · Storyteller · YouTuber</p>
 <h1>Behind every video, there is a <em>story.</em></h1>
 <p class="lead">I'm Rashid Lumunye — a Ugandan filmmaker living in Dubai. I arrived with a suitcase and a tourist visa. Seven years later, I tell the stories of this city and the people chasing their dreams in it.</p>
 <div class="hero-cta">
-<a class="btn" href="https://www.youtube.com/@RashidLumunye" target="_blank" rel="noopener">▶ Watch on YouTube</a>
+<a class="btn" href="https://www.youtube.com/@RashidLumunye" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" style="vertical-align:-3px;margin-right:8px"><path d="M8 5v14l11-7z"/></svg>Watch on YouTube</a>
 <a class="btn ghost" href="#work">Work With Me</a>
 </div>
 </div>
@@ -165,16 +210,16 @@ section{padding:76px 0}
 <p>Travel, culture and real human journeys — from Dubai to Uganda, New York to Boston.</p></div>
 <div class="videos">
 <a class="card reveal" href="https://www.youtube.com/@RashidLumunye/videos" target="_blank" rel="noopener">
-<div class="thumb"><img src="images/dubai-night-opt.jpg" alt="Dubai at night"><div class="play"><i>▶</i></div></div>
+<div class="thumb"><img src="images/dubai-night-opt.jpg" alt="Dubai at night"><div class="play"><i><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></i></div></div>
 <div class="body"><span class="tag">Dubai · My Journey</span><h3>How I Went From Zero to Dubai Golden Residency</h3><p>The full story — bunk beds, AED 1,500 salary, and the visa that changed everything.</p></div></a>
 <a class="card reveal" href="https://www.youtube.com/@RashidLumunye/videos" target="_blank" rel="noopener">
-<div class="thumb"><img src="images/rashid-summit.jpg" alt="Rashid Lumunye speaking on stage"><div class="play"><i>▶</i></div></div>
+<div class="thumb"><img src="images/rashid-summit.jpg" alt="Rashid Lumunye speaking on stage"><div class="play"><i><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></i></div></div>
 <div class="body"><span class="tag">Documentary · Response</span><h3>My Response to BBC After the Death in Dubai Documentary</h3><p>When my footage appeared in a BBC documentary, I told my side of the story.</p></div></a>
 <a class="card reveal" href="https://www.youtube.com/@RashidLumunye/videos" target="_blank" rel="noopener">
-<div class="thumb"><img src="images/kampala-opt.jpg" alt="Kampala Uganda"><div class="play"><i>▶</i></div></div>
+<div class="thumb"><img src="images/kampala-opt.jpg" alt="Kampala Uganda"><div class="play"><i><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></i></div></div>
 <div class="body"><span class="tag">Travel · Culture</span><h3>24 Hours in New York &amp; Boston</h3><p>An African storyteller takes on America — one city, one day, one camera.</p></div></a>
 </div>
-<div style="text-align:center;margin-top:44px"><a class="btn ghost" href="https://www.youtube.com/@RashidLumunye" target="_blank" rel="noopener">All 222 Videos on YouTube →</a></div>
+<div style="text-align:center;margin-top:44px"><a class="btn ghost" href="https://www.youtube.com/@RashidLumunye" target="_blank" rel="noopener">All 222 Videos on YouTube<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-2px;margin-left:6px"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
 </div></section>
 
 <section id="work" class="work"><div class="wrap">
@@ -211,14 +256,14 @@ section{padding:76px 0}
 <p>For brand collaborations, speaking and media — write to me. I read every serious message myself.</p>
 <a class="btn" href="mailto:hello@rashidlumunye.com">hello@rashidlumunye.com</a>
 <div style="margin-top:26px;display:flex;gap:22px;justify-content:center;flex-wrap:wrap">
-<a href="https://www.youtube.com/@RashidLumunye" target="_blank" rel="noopener">YouTube ↗</a>
-<a href="https://www.instagram.com/rashidfreestyler" target="_blank" rel="noopener">Instagram ↗</a>
+<a href="https://www.youtube.com/@RashidLumunye" target="_blank" rel="noopener">YouTube<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-1px;margin-left:5px"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+<a href="https://www.instagram.com/rashidfreestyler" target="_blank" rel="noopener">Instagram<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:-1px;margin-left:5px"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
 </div>
 </div></section>
 
 <footer><div class="wrap">
 <span>© <span id="yr"></span> Rashid Lumunye · Dubai, UAE</span>
-<span>Uganda 🇺🇬 → Dubai 🇦🇪 · Behind every video, there is a story.</span>
+<span>Uganda to Dubai · Behind every video, there is a story.</span>
 </div></footer>
 
 <script>
